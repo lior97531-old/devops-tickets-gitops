@@ -5,7 +5,7 @@ image:
   repository: tickets
   tag: "1"
 
-officeId: T-0000      # write yours here: the office ID at the top of the chat
+officeId: T-5206      # write yours here: the office ID at the top of the chat
 
 store: sqlite             # where the tickets are kept: sqlite (a file inside each pod) or postgres (the Secret db)
 
